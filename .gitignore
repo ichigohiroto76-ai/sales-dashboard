@@ -24,3 +24,9 @@ build/
 # Codex workspace-only folders
 work/
 outputs/
+
+# wrangler files
+.wrangler
+.dev.vars*
+!.dev.vars.example
+!.env.example
